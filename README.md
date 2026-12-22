@@ -13,7 +13,7 @@ Every game here is **free**, runs on **Windows and macOS**, and is a **downloada
 | Game | What it is | Latest version | Released | Downloads | Official website |
 |---|---|---|---|---|---|
 | **Grand Apex** | Formula-style racing game | [1.8.8](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.8) | 15 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-windows-x64.zip)<br>[macOS (Apple silicon and Intel)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-macos-universal.zip) | [grandapex.vercel.app](https://grandapex.vercel.app) |
-| **CookFaster** | Chaotic co-op cooking game for 1 to 10 chefs | [2.0.3](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.3) | 21 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.3/cookfaster-2.0.3-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.3/cookfaster-2.0.3-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.3/cookfaster-2.0.3-macos-x64.zip) | [cookfaster.vercel.app](https://cookfaster.vercel.app) |
+| **CookFaster** | Chaotic co-op cooking game for 1 to 10 chefs | [2.0.4](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.4) | 22 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.4/cookfaster-2.0.4-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.4/cookfaster-2.0.4-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.4/cookfaster-2.0.4-macos-x64.zip) | [cookfaster.vercel.app](https://cookfaster.vercel.app) |
 | **DISPATCH 911** | Emergency dispatch simulator | [1.2.2](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.2) | 7 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-macos-arm64.dmg) | [dispatch911.vercel.app](https://dispatch911.vercel.app) |
 | **Night Shift** | First-person convenience-store horror game | [1.1.3](https://github.com/boseit-dev/boseit-builds/releases/tag/night-shift-1.1.3) | 7 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-windows-x64.zip)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-x64.zip) | [nightshiftgame.vercel.app](https://nightshiftgame.vercel.app) |
 | **RIGSMITH** | PC building and repair simulator | [1.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.1) | 6 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-arm64.dmg)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-x64.dmg) | [rigsmithgame.vercel.app](https://rigsmithgame.vercel.app) |
@@ -64,14 +64,14 @@ The result should match exactly. If it doesn't, delete the file and download it 
 <!-- /sync -->
 
 </details>
-<details><summary><b>CookFaster</b> <!-- sync:version:cookfaster -->2.0.3<!-- /sync --></summary>
+<details><summary><b>CookFaster</b> <!-- sync:version:cookfaster -->2.0.4<!-- /sync --></summary>
 
 <!-- sync:checksums:cookfaster -->
 | File | SHA-256 |
 |---|---|
-| `cookfaster-2.0.3-windows-x64-setup.exe` | `b7be1daa48b7239aa2ff09bbc3c34b6a97a0601398d06fe5eaf67dbdfa15d14b` |
-| `cookfaster-2.0.3-macos-arm64.zip` | `c8d3d65aa56594c0354ba8e117c9283b8e14cba49a2e48410195b3a12bd9b64e` |
-| `cookfaster-2.0.3-macos-x64.zip` | `cbe5480d27080a8d158e0bdebda35fc0cd25e8de62a4aa74b1f3b8a4e056b4ac` |
+| `cookfaster-2.0.4-windows-x64-setup.exe` | `1e5cdaeb0268abeb1e60b8319ba04d3d656ae9b6bdc43b274bd4f9f7d19066f4` |
+| `cookfaster-2.0.4-macos-arm64.zip` | `9c7cbe052499f8c78cd5d48001ce3f4c352fa349b6d3e88dfa86ad730c62d164` |
+| `cookfaster-2.0.4-macos-x64.zip` | `d33948fb6457c53aa82f11e1983b053e5763ac0aecb1b9f58979015ccc5aa4b6` |
 <!-- /sync -->
 
 </details>
