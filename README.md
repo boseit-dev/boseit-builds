@@ -131,4 +131,4 @@ Grand Apex is also available for Linux as an extra download on its website. Olde
 - **Security issues:** please report privately; see the [security policy](https://github.com/boseit-dev/boseit-builds/security/policy).
 - **Privacy:** [privacy policy](https://boseitgames.vercel.app/privacy) · [terms](https://boseitgames.vercel.app/terms)
 
-[Boseit Games](https://boseitgames.vercel.app) · [itch.io](https://boseit.itch.io) · [YouTube](https://www.youtube.com/@BoseitStudio) · [GitHub](https://github.com/boseit-dev)
+[Boseit Games](https://boseitgames.vercel.app) · [itch.io](https://boseit.itch.io) · [YouTube](https://www.youtube.com/channel/UC57UUKGIMP1VbLgNTg5evRw) · [GitHub](https://github.com/boseit-dev)
