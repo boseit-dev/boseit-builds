@@ -16,7 +16,7 @@ Every game here is **free**, runs on **Windows and macOS**, and is a **downloada
 | **CookFaster** | Chaotic co-op cooking game for 1 to 10 chefs | [2.0.6](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.6) | 23 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-macos-x64.zip) | [cookfaster.vercel.app](https://cookfaster.vercel.app) |
 | **DISPATCH 911** | Emergency dispatch simulator | [1.2.2](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.2) | 7 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-macos-arm64.dmg) | [dispatch911.vercel.app](https://dispatch911.vercel.app) |
 | **Night Shift** | First-person convenience-store horror game | [1.1.3](https://github.com/boseit-dev/boseit-builds/releases/tag/night-shift-1.1.3) | 7 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-windows-x64.zip)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-x64.zip) | [nightshiftgame.vercel.app](https://nightshiftgame.vercel.app) |
-| **RIGSMITH** | PC building and repair simulator | [1.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.1) | 6 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-arm64.dmg)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-x64.dmg) | [rigsmithgame.vercel.app](https://rigsmithgame.vercel.app) |
+| **RIGSMITH** | PC building and repair simulator | [1.0.2](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.2) | 28 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-macos-arm64.dmg)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-macos-x64.dmg) | [rigsmithgame.vercel.app](https://rigsmithgame.vercel.app) |
 | **Lantern & Loaf** | Cosy magical bakery adventure | [1.1.2](https://github.com/boseit-dev/boseit-builds/releases/tag/lantern-and-loaf-1.1.2) | 6 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/lantern-and-loaf-1.1.2/LanternAndLoaf-1.1.2-windows-x64.zip)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/lantern-and-loaf-1.1.2/LanternAndLoaf-1.1.2-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/lantern-and-loaf-1.1.2/LanternAndLoaf-1.1.2-macos-x64.zip) | [lanternandloaf.vercel.app](https://lanternandloaf.vercel.app) |
 <!-- /sync -->
 
@@ -96,14 +96,14 @@ The result should match exactly. If it doesn't, delete the file and download it 
 <!-- /sync -->
 
 </details>
-<details><summary><b>RIGSMITH</b> <!-- sync:version:rigsmith -->1.0.1<!-- /sync --></summary>
+<details><summary><b>RIGSMITH</b> <!-- sync:version:rigsmith -->1.0.2<!-- /sync --></summary>
 
 <!-- sync:checksums:rigsmith -->
 | File | SHA-256 |
 |---|---|
-| `RIGSMITH-1.0.1-windows-x64-setup.exe` | `45c3ad7b24020ad486b82c80d26b2febdff72234adc1e488bfbbb4cbba25d41a` |
-| `RIGSMITH-1.0.1-macos-arm64.dmg` | `acb4d31182c2442811983b91b1b25a432b23bdcd64cb34409582912bc30789fa` |
-| `RIGSMITH-1.0.1-macos-x64.dmg` | `c261cb6e6bd28cb5508b390a27353ac9cdcd980b527bb35d9cfd3892bdf26f97` |
+| `RIGSMITH-1.0.2-windows-x64-setup.exe` | `11c6e3f807d161b3fc7b1c7571b0358151797cfa11aa679d31406c1659090bb7` |
+| `RIGSMITH-1.0.2-macos-arm64.dmg` | `24a276d65abcb90cb24d5dc281571f569b6507feaa2d1f492f3f70f2d990a190` |
+| `RIGSMITH-1.0.2-macos-x64.dmg` | `f1a0037483cdacac65159a4ca87edc3a9e50e68de2315a53f08c0fff9eeefc50` |
 <!-- /sync -->
 
 </details>
