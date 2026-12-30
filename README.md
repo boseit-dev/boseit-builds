@@ -12,7 +12,7 @@ Every game here is **free**, runs on **Windows and macOS**, and is a **downloada
 <!-- sync:catalogue:all -->
 | Game | What it is | Latest version | Released | Downloads | Official website |
 |---|---|---|---|---|---|
-| **Grand Apex** | Formula-style racing game | [1.8.8](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.8) | 15 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-windows-x64.zip)<br>[macOS (Apple silicon and Intel)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-macos-universal.zip) | [grandapex.vercel.app](https://grandapex.vercel.app) |
+| **Grand Apex** | Formula-style racing game | [2.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-2.0.1) | 31 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-2.0.1/GrandApex-2.0.1-windows-x64.zip)<br>[macOS (Apple silicon and Intel)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-2.0.1/GrandApex-2.0.1-macos-universal.zip) | [grandapex.vercel.app](https://grandapex.vercel.app) |
 | **CookFaster** | Chaotic co-op cooking game for 1 to 10 chefs | [2.0.6](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.6) | 23 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-macos-x64.zip) | [cookfaster.vercel.app](https://cookfaster.vercel.app) |
 | **DISPATCH 911** | Emergency dispatch simulator | [1.2.2](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.2) | 7 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-macos-arm64.dmg) | [dispatch911.vercel.app](https://dispatch911.vercel.app) |
 | **Night Shift** | First-person convenience-store horror game | [1.1.3](https://github.com/boseit-dev/boseit-builds/releases/tag/night-shift-1.1.3) | 7 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-windows-x64.zip)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-x64.zip) | [nightshiftgame.vercel.app](https://nightshiftgame.vercel.app) |
@@ -54,13 +54,13 @@ GitHub shows a SHA-256 checksum next to every file on each release page. The che
 
 The result should match exactly. If it doesn't, delete the file and download it again from this page.
 
-<details><summary><b>Grand Apex</b> <!-- sync:version:grand-apex -->1.8.8<!-- /sync --></summary>
+<details><summary><b>Grand Apex</b> <!-- sync:version:grand-apex -->2.0.1<!-- /sync --></summary>
 
 <!-- sync:checksums:grand-apex -->
 | File | SHA-256 |
 |---|---|
-| `GrandApex-1.8.8-windows-x64.zip` | `75e5041516e676f5fa408628a3eb99057e43e17a95161de87c2a7aae6dfba649` |
-| `GrandApex-1.8.8-macos-universal.zip` | `426a08b4f903cc09327dd2593da5eba8f6c0e0ee80775917fa53e19636e6c57b` |
+| `GrandApex-2.0.1-windows-x64.zip` | `1ab6cc7c1638a84ad1952f5e08f380291ad828ad8b7220c80005c824fec1caac` |
+| `GrandApex-2.0.1-macos-universal.zip` | `edb15e2bc3ef48437c10fe7b62bccfac15e522f794de6bf43e5d812ed5f70f20` |
 <!-- /sync -->
 
 </details>
