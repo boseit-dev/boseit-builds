@@ -24,12 +24,12 @@ Not sure which file you need? Each game's official website has a download page t
 
 | Game | Showcase | itch.io | Trailer |
 |---|---|---|---|
-| Grand Apex | [grand-apex-game](https://github.com/boseit-dev/grand-apex-game) | [boseit.itch.io/grand-apex](https://boseit.itch.io/grand-apex) | [YouTube](https://www.youtube.com/watch?v=9a8GVY7MR1c) |
-| CookFaster | [cookfaster-game](https://github.com/boseit-dev/cookfaster-game) | [boseit.itch.io/cookfaster](https://boseit.itch.io/cookfaster) | [YouTube](https://www.youtube.com/watch?v=lv5c1df4Bm0) |
-| DISPATCH 911 | [dispatch-911-game](https://github.com/boseit-dev/dispatch-911-game) | [boseit.itch.io/dispatch-911](https://boseit.itch.io/dispatch-911) | [YouTube](https://www.youtube.com/watch?v=qZ9cyhOJ20Y) |
-| Night Shift | [night-shift-game](https://github.com/boseit-dev/night-shift-game) | [boseit.itch.io/night-shift](https://boseit.itch.io/night-shift) | [YouTube](https://www.youtube.com/watch?v=3zZekfPKW8A) |
-| RIGSMITH | [rigsmith-game](https://github.com/boseit-dev/rigsmith-game) | [boseit.itch.io/rigsmith](https://boseit.itch.io/rigsmith) | [YouTube](https://www.youtube.com/watch?v=xcRG-JfKT2o) |
-| Lantern & Loaf | [lantern-and-loaf-game](https://github.com/boseit-dev/lantern-and-loaf-game) | [boseit.itch.io/lantern-and-loaf](https://boseit.itch.io/lantern-and-loaf) | [YouTube](https://www.youtube.com/watch?v=GqIQDLED6UU) |
+| Grand Apex | [grand-apex-game](https://github.com/boseit-dev/grand-apex-game) | [boseit.itch.io/grand-apex](https://boseit.itch.io/grand-apex) | [YouTube](https://www.youtube.com/watch?v=spRPAalK7XM) |
+| CookFaster | [cookfaster-game](https://github.com/boseit-dev/cookfaster-game) | [boseit.itch.io/cookfaster](https://boseit.itch.io/cookfaster) | [YouTube](https://www.youtube.com/watch?v=Tun-JxFHRMA) |
+| DISPATCH 911 | [dispatch-911-game](https://github.com/boseit-dev/dispatch-911-game) | [boseit.itch.io/dispatch-911](https://boseit.itch.io/dispatch-911) | [YouTube](https://www.youtube.com/watch?v=0twtew_1x48) |
+| Night Shift | [night-shift-game](https://github.com/boseit-dev/night-shift-game) | [boseit.itch.io/night-shift](https://boseit.itch.io/night-shift) | [YouTube](https://www.youtube.com/watch?v=raUlHeD5dM8) |
+| RIGSMITH | [rigsmith-game](https://github.com/boseit-dev/rigsmith-game) | [boseit.itch.io/rigsmith](https://boseit.itch.io/rigsmith) | [YouTube](https://www.youtube.com/watch?v=H2DCCIOcW0I) |
+| Lantern & Loaf | [lantern-and-loaf-game](https://github.com/boseit-dev/lantern-and-loaf-game) | [boseit.itch.io/lantern-and-loaf](https://boseit.itch.io/lantern-and-loaf) | [YouTube](https://www.youtube.com/watch?v=hiwZ_EBKDSQ) |
 
 ## Installing
 
