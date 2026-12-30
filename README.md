@@ -1,8 +1,8 @@
-<p align="center"><img src=".github/banner.jpg" alt="Boseit Games: Grand Apex, CookFaster, DISPATCH 911, Night Shift, RIGSMITH and Lantern &amp; Loaf" width="100%"></p>
+<p align="center"><img src=".github/banner.jpg" alt="Boseit Studio: Grand Apex, CookFaster, DISPATCH 911, Night Shift, RIGSMITH and Lantern &amp; Loaf" width="100%"></p>
 
-# Boseit Games builds
+# Boseit Studio builds
 
-Official downloads for the free desktop games by [Boseit Games](https://boseitgames.vercel.app), an independent game studio.
+Official downloads for the free desktop games by [Boseit Studio](https://boseitstudio.vercel.app), an independent game studio.
 Every game here is **free**, runs on **Windows and macOS**, and is a **downloadable desktop game, not a browser game**. Installed copies update themselves from the releases in this repository.
 
 > This repository only hosts release files. The games' source code is private. Each game has a public showcase repository with screenshots, trailers and details (linked below).
@@ -127,8 +127,8 @@ Grand Apex is also available for Linux as an extra download on its website. Olde
 
 ## Support and security
 
-- **Problems, bugs or questions:** [Boseit Games support](https://boseitgames.vercel.app/support), or the report button inside each game.
+- **Problems, bugs or questions:** [Boseit Studio support](https://boseitstudio.vercel.app/support), or the report button inside each game.
 - **Security issues:** please report privately; see the [security policy](https://github.com/boseit-dev/boseit-builds/security/policy).
-- **Privacy:** [privacy policy](https://boseitgames.vercel.app/privacy) · [terms](https://boseitgames.vercel.app/terms)
+- **Privacy:** [privacy policy](https://boseitstudio.vercel.app/privacy) · [terms](https://boseitstudio.vercel.app/terms)
 
-[Boseit Games](https://boseitgames.vercel.app) · [itch.io](https://boseit.itch.io) · [YouTube](https://www.youtube.com/channel/UC57UUKGIMP1VbLgNTg5evRw) · [GitHub](https://github.com/boseit-dev)
+[Boseit Studio](https://boseitstudio.vercel.app) · [itch.io](https://boseit.itch.io) · [YouTube](https://www.youtube.com/channel/UC57UUKGIMP1VbLgNTg5evRw) · [GitHub](https://github.com/boseit-dev)
