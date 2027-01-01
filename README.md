@@ -14,9 +14,9 @@ Every game here is **free**, runs on **Windows and macOS**, and is a **downloada
 |---|---|---|---|---|---|
 | **Grand Apex** | Formula-style racing game | [2.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-2.0.1) | 31 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-2.0.1/GrandApex-2.0.1-windows-x64.zip)<br>[macOS (Apple silicon and Intel)](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-2.0.1/GrandApex-2.0.1-macos-universal.zip) | [grandapex.vercel.app](https://grandapex.vercel.app) |
 | **CookFaster** | Chaotic co-op cooking game for 1 to 10 chefs | [2.0.6](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.6) | 23 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.6/cookfaster-2.0.6-macos-x64.zip) | [cookfaster.vercel.app](https://cookfaster.vercel.app) |
-| **DISPATCH 911** | Emergency dispatch simulator | [1.2.2](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.2) | 7 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-macos-arm64.dmg) | [dispatch911.vercel.app](https://dispatch911.vercel.app) |
+| **DISPATCH 911** | Emergency dispatch simulator | [1.2.4](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.4) | 1 January 2027 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.4/DISPATCH911-1.2.4-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.4/DISPATCH911-1.2.4-macos-arm64.dmg) | [dispatch911.vercel.app](https://dispatch911.vercel.app) |
 | **Night Shift** | First-person convenience-store horror game | [1.1.3](https://github.com/boseit-dev/boseit-builds/releases/tag/night-shift-1.1.3) | 7 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-windows-x64.zip)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/night-shift-1.1.3/NightShift-1.1.3-macos-x64.zip) | [nightshiftgame.vercel.app](https://nightshiftgame.vercel.app) |
-| **RIGSMITH** | PC building and repair simulator | [1.0.2](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.2) | 28 December 2026 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-macos-arm64.dmg)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-macos-x64.dmg) | [rigsmithgame.vercel.app](https://rigsmithgame.vercel.app) |
+| **RIGSMITH** | PC building and repair simulator | [1.0.4](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.4) | 1 January 2027 | [Windows installer (64-bit)](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.4/RIGSMITH-1.0.4-windows-x64-setup.exe)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.4/RIGSMITH-1.0.4-macos-arm64.dmg)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.4/RIGSMITH-1.0.4-macos-x64.dmg) | [rigsmithgame.vercel.app](https://rigsmithgame.vercel.app) |
 | **Lantern & Loaf** | Cosy magical bakery adventure | [1.1.2](https://github.com/boseit-dev/boseit-builds/releases/tag/lantern-and-loaf-1.1.2) | 6 December 2026 | [Windows (64-bit, zip)](https://github.com/boseit-dev/boseit-builds/releases/download/lantern-and-loaf-1.1.2/LanternAndLoaf-1.1.2-windows-x64.zip)<br>[macOS, Apple silicon](https://github.com/boseit-dev/boseit-builds/releases/download/lantern-and-loaf-1.1.2/LanternAndLoaf-1.1.2-macos-arm64.zip)<br>[macOS, Intel](https://github.com/boseit-dev/boseit-builds/releases/download/lantern-and-loaf-1.1.2/LanternAndLoaf-1.1.2-macos-x64.zip) | [lanternandloaf.vercel.app](https://lanternandloaf.vercel.app) |
 <!-- /sync -->
 
@@ -75,13 +75,13 @@ The result should match exactly. If it doesn't, delete the file and download it 
 <!-- /sync -->
 
 </details>
-<details><summary><b>DISPATCH 911</b> <!-- sync:version:dispatch-911 -->1.2.2<!-- /sync --></summary>
+<details><summary><b>DISPATCH 911</b> <!-- sync:version:dispatch-911 -->1.2.4<!-- /sync --></summary>
 
 <!-- sync:checksums:dispatch-911 -->
 | File | SHA-256 |
 |---|---|
-| `DISPATCH911-1.2.2-windows-x64-setup.exe` | `a1a347557dd32b0e870d21e20e40c8343377ba43f5beb62a74ac9ca44f271ee2` |
-| `DISPATCH911-1.2.2-macos-arm64.dmg` | `5e4d8ed39da4e718d5dd109df63e66fb838b2d4363ebca59f3aa40c18b978b45` |
+| `DISPATCH911-1.2.4-windows-x64-setup.exe` | `c67e7c933d6a37dfea39bb6f65e45436871b70f8b720e5ae367a28eb272d89a9` |
+| `DISPATCH911-1.2.4-macos-arm64.dmg` | `130b07839040c3b6dc336faab47441929ad35d72dfc4add0ce64950a8d52e5af` |
 <!-- /sync -->
 
 </details>
@@ -96,14 +96,14 @@ The result should match exactly. If it doesn't, delete the file and download it 
 <!-- /sync -->
 
 </details>
-<details><summary><b>RIGSMITH</b> <!-- sync:version:rigsmith -->1.0.2<!-- /sync --></summary>
+<details><summary><b>RIGSMITH</b> <!-- sync:version:rigsmith -->1.0.4<!-- /sync --></summary>
 
 <!-- sync:checksums:rigsmith -->
 | File | SHA-256 |
 |---|---|
-| `RIGSMITH-1.0.2-windows-x64-setup.exe` | `11c6e3f807d161b3fc7b1c7571b0358151797cfa11aa679d31406c1659090bb7` |
-| `RIGSMITH-1.0.2-macos-arm64.dmg` | `24a276d65abcb90cb24d5dc281571f569b6507feaa2d1f492f3f70f2d990a190` |
-| `RIGSMITH-1.0.2-macos-x64.dmg` | `f1a0037483cdacac65159a4ca87edc3a9e50e68de2315a53f08c0fff9eeefc50` |
+| `RIGSMITH-1.0.4-windows-x64-setup.exe` | `16fb7811b1a2beabf3f2148c5941bb99cc80296d39c7e4ae10434bb93aab7af6` |
+| `RIGSMITH-1.0.4-macos-arm64.dmg` | `39fffc0b9bda4fff3a5996d4af5a03a34002eb2c32b29b120c18f723d0b475a0` |
+| `RIGSMITH-1.0.4-macos-x64.dmg` | `e151867ede51686a8fc241e854156de4b33d41eca852f3475090f18a1638f1ca` |
 <!-- /sync -->
 
 </details>
